@@ -5,7 +5,7 @@ if (!defined('__TYPECHO_ROOT_DIR__')) exit;
  * 自定义头像插件（修正版）
  *
  * @package CustomAvatar
- * @author 期望ai
+ * @author 小智xyz
  * @version 1.0.5
  * @link https://example.com
  */
