@@ -119,7 +119,7 @@ CustomAvatar/
 感谢 Typecho 社区 🌱 与所有使用者的支持！  
 有任何建议欢迎反馈～我们一起让博客更有趣！💌
 
-> 📢 插件作者：期望ai  
+> 📢 插件作者：小智xyz  
 🔗 官网链接：https://github.com/xyz66882/CustomAvatar
 > 
 📅 当前版本：`v1.0.5` | 更新日期：2025年9月18日
